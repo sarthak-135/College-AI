@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Results - College AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🎓</span>
+        <span class="logo-text">College<span class="accent">AI</span></span>
+      </a>
+      <a href="form.html" class="btn btn-outline">← Edit Profile</a>
+    </div>
+  </nav>
+
+  <div class="loading-screen" id="loadingScreen">
+    <div class="spinner"></div>
+    <p>Finding your best colleges...</p>
+  </div>
+
+  <div class="results-page" id="resultsPage" style="display:none">
+    <div class="results-header">
+      <div class="container">
+        <h1>Your College Matches 🎯</h1>
+        <p id="resultsSubtitle">Based on your profile, here are your best matches</p>
+      </div>
+    </div>
+    <div class="container">
+      <div id="collegeList"></div>
+    </div>
+  </div>
+
+  <div class="error-screen" id="errorScreen" style="display:none">
+    <div class="error-content">
+      <div class="error-icon">😕</div>
+      <h2>Something went wrong</h2>
+      <p id="errorMessage">Could not connect to the backend.</p>
+      <a href="form.html" class="btn btn-primary">← Go Back</a>
+    </div>
+  </div>
+
+  <button id="backToTop" class="back-to-top" title="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})" style="display:none">↑</button>
+
+  <script src="js/config.js"></script>
+  <script src="js/results.js"></script>
+</body>
+</html>

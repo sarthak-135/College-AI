@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile - College AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🎓</span>
+        <span class="logo-text">College<span class="accent">AI</span></span>
+      </a>
+      <span class="nav-step">Step 1 of 2 — Your Profile</span>
+    </div>
+  </nav>
+
+  <div class="form-page">
+    <div class="loading-screen" id="formLoading">
+      <div class="spinner"></div>
+      <p>Loading...</p>
+    </div>
+
+    <div class="form-container" id="formBody" style="display:none">
+      <div class="form-header">
+        <h1>Tell Us About Yourself</h1>
+        <p>We'll use this to find the best colleges for you</p>
+      </div>
+
+      <form id="studentForm">
+        <div class="form-section">
+          <label class="form-label">📊 HSC / 12th Percentage <span class="required">*</span></label>
+          <input type="number" id="hscPercentage" class="form-input" placeholder="e.g. 85.5" min="0" max="100" step="0.1" required />
+        </div>
+
+        <div class="form-section">
+          <label class="form-label">📚 Your Stream <span class="required">*</span></label>
+          <div class="stream-grid" id="streamGrid">
+            <div class="stream-card" data-stream="PCM">🔬 PCM<br/><small>Physics, Chemistry, Maths</small></div>
+            <div class="stream-card" data-stream="PCB">🧬 PCB<br/><small>Physics, Chemistry, Biology</small></div>
+            <div class="stream-card" data-stream="PCMB">⚗️ PCMB<br/><small>All Science Subjects</small></div>
+            <div class="stream-card" data-stream="Commerce">💼 Commerce<br/><small>Accounts, Economics, Business</small></div>
+            <div class="stream-card" data-stream="Arts/Humanities">🎨 Arts / Humanities<br/><small>History, Sociology, Political Sci</small></div>
+          </div>
+          <input type="hidden" id="selectedStream" required />
+        </div>
+
+        <div class="form-section" id="branchSection" style="display:none">
+          <label class="form-label">🎯 Preferred Branches / Courses <span class="required">*</span></label>
+          <p class="form-hint">Select all that interest you</p>
+          <div class="checkbox-grid" id="branchGrid"></div>
+        </div>
+
+        <div class="form-section" id="examSection" style="display:none">
+          <label class="form-label">📝 Entrance Exams Appeared In</label>
+          <p class="form-hint">Select exams you have taken or plan to take</p>
+          <div class="checkbox-grid" id="examGrid"></div>
+        </div>
+
+        <div class="form-section" id="rankSection" style="display:none">
+          <label class="form-label">🏅 Your Exam Ranks / Scores</label>
+          <div id="rankInputs"></div>
+        </div>
+
+        <div class="form-section">
+          <label class="form-label">📍 Preferred States / Locations <span class="required">*</span></label>
+          <p class="form-hint">Select all states you're open to studying in</p>
+          <div class="search-box">
+            <input type="text" id="locationSearch" class="form-input" placeholder="Search states..." />
+          </div>
+          <div class="select-toggle">
+            <button type="button" id="selectAllLocations" class="btn-link">Select All</button>
+            <span class="toggle-sep">|</span>
+            <button type="button" id="clearAllLocations" class="btn-link">Clear All</button>
+          </div>
+          <div class="checkbox-grid" id="locationGrid"></div>
+        </div>
+
+        <div class="form-section">
+          <label class="form-label">💰 Annual Budget (in ₹) <span class="required">*</span></label>
+          <input type="number" id="annualBudget" class="form-input" placeholder="e.g. 200000" min="1" required />
+          <p class="form-hint" id="budgetDisplay"></p>
+        </div>
+
+        <div class="form-error" id="formError" style="display:none"></div>
+
+        <button type="submit" class="btn btn-primary btn-large btn-full" id="submitBtn">
+          🔍 Find My Colleges
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>

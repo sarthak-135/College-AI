@@ -1,0 +1,488 @@
+[
+  {
+    "name": "Indian Institute of Technology Bombay (IITB)",
+    "location": "Mumbai",
+    "state": "Maharashtra",
+    "annual_fees": 230000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "CSE - AI & ML", "Electrical Engineering (EE)", "Mechanical Engineering", "Civil Engineering", "Chemical Engineering", "Aerospace Engineering"],
+    "streams_accepted": ["PCM", "PCMB"],
+    "exam_cutoffs": {"JEE Advanced": 500, "JEE Main": 1000},
+    "official_website": "https://www.iitb.ac.in",
+    "ranking": 1,
+    "community_insights": {
+      "placements": "Exceptional placements. Average package 20+ LPA. Top recruiters: Google, Microsoft, Goldman Sachs.",
+      "hostel_life": "Great hostel facilities. 13 hostels on campus. Vibrant student life with fests like Mood Indigo and Techfest.",
+      "faculty_feedback": "World-class faculty. Many are IIT alumni with PhDs from top global universities.",
+      "general_reviews": "One of the best engineering colleges in India. Highly competitive but extremely rewarding.",
+      "harsh_truths": "Extremely high competition. Mental health issues are common. Cutoffs are among the toughest in the world. Not for the faint-hearted."
+    }
+  },
+  {
+    "name": "Indian Institute of Technology Delhi (IITD)",
+    "location": "New Delhi",
+    "state": "Delhi",
+    "annual_fees": 220000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "CSE - AI & ML", "Electrical Engineering (EE)", "Mechanical Engineering", "Civil Engineering", "Chemical Engineering"],
+    "streams_accepted": ["PCM", "PCMB"],
+    "exam_cutoffs": {"JEE Advanced": 300, "JEE Main": 800},
+    "official_website": "https://home.iitd.ac.in",
+    "ranking": 2,
+    "community_insights": {
+      "placements": "Top-tier placements. Average package 18+ LPA. Strong alumni network in Silicon Valley.",
+      "hostel_life": "Good hostel facilities in the heart of Delhi. Easy access to city life.",
+      "faculty_feedback": "Excellent faculty with strong research output.",
+      "general_reviews": "Premier engineering institution with great industry connections.",
+      "harsh_truths": "Delhi pollution is a real concern. Extremely tough to get in. Peer pressure is intense."
+    }
+  },
+  {
+    "name": "BITS Pilani",
+    "location": "Pilani",
+    "state": "Rajasthan",
+    "annual_fees": 550000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "Electronics & Communication (ECE)", "Mechanical Engineering", "Chemical Engineering", "B.Sc IT", "B.Sc (Physics, Chemistry, Maths)"],
+    "streams_accepted": ["PCM", "PCMB"],
+    "exam_cutoffs": {"BITSAT": 360},
+    "official_website": "https://www.bits-pilani.ac.in",
+    "ranking": 5,
+    "community_insights": {
+      "placements": "Excellent placements. Practice School (PS) program is unique and highly valued by industry.",
+      "hostel_life": "Campus is isolated but self-sufficient. Great campus life with Oasis and APOGEE fests.",
+      "faculty_feedback": "Good faculty. Research culture is growing.",
+      "general_reviews": "Best private engineering college in India. Flexible curriculum is a big plus.",
+      "harsh_truths": "Very expensive. Pilani is a remote town with limited outside exposure. Fees have been increasing every year."
+    }
+  },
+  {
+    "name": "VIT University Vellore",
+    "location": "Vellore",
+    "state": "Tamil Nadu",
+    "annual_fees": 200000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "CSE - AI & ML", "CSE - Data Science", "CSE - Cybersecurity", "CSE - IoT", "Electronics & Communication (ECE)", "Mechanical Engineering", "Civil Engineering"],
+    "streams_accepted": ["PCM", "PCMB"],
+    "exam_cutoffs": {"VITEEE": 50000, "JEE Main": 200000},
+    "official_website": "https://vit.ac.in",
+    "ranking": 11,
+    "community_insights": {
+      "placements": "Good placements for CSE. Average package 5-7 LPA. Top companies visit campus.",
+      "hostel_life": "Large campus. Hostels are decent. Food could be better.",
+      "faculty_feedback": "Mixed reviews. Some excellent professors, some average.",
+      "general_reviews": "Good college for those who miss IIT/NIT cutoffs. Strong industry connections.",
+      "harsh_truths": "Attendance policy is very strict (75% mandatory). Marks-based internal system can be stressful. Not all branches have equal placement opportunities."
+    }
+  },
+  {
+    "name": "SRM Institute of Science and Technology",
+    "location": "Chennai",
+    "state": "Tamil Nadu",
+    "annual_fees": 250000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "CSE - AI & ML", "CSE - Data Science", "Electronics & Communication (ECE)", "Mechanical Engineering", "Civil Engineering", "Biotechnology Engineering"],
+    "streams_accepted": ["PCM", "PCB", "PCMB"],
+    "exam_cutoffs": {"SRMJEEE": 10000, "JEE Main": 500000},
+    "official_website": "https://www.srmist.edu.in",
+    "ranking": 20,
+    "community_insights": {
+      "placements": "Decent placements for CSE. Average 4-6 LPA. Some students get 10+ LPA.",
+      "hostel_life": "Large campus with good facilities. Hostels are comfortable.",
+      "faculty_feedback": "Faculty quality varies by department.",
+      "general_reviews": "Good option for students who want a private college experience.",
+      "harsh_truths": "Management quota seats are expensive. Placement statistics can be misleading - not all students get placed. Research culture is weak."
+    }
+  },
+  {
+    "name": "All India Institute of Medical Sciences (AIIMS) Delhi",
+    "location": "New Delhi",
+    "state": "Delhi",
+    "annual_fees": 7000,
+    "courses_offered": ["MBBS", "B.Sc Nursing", "BPT (Physiotherapy)"],
+    "streams_accepted": ["PCB", "PCMB"],
+    "exam_cutoffs": {"NEET UG": 50},
+    "official_website": "https://www.aiims.edu",
+    "ranking": 1,
+    "community_insights": {
+      "placements": "AIIMS graduates are highly sought after globally. Most pursue PG (MD/MS) after MBBS.",
+      "hostel_life": "Good hostel facilities. Campus is well-maintained.",
+      "faculty_feedback": "World-class faculty. Best medical education in India.",
+      "general_reviews": "Dream college for every medical aspirant. Extremely prestigious.",
+      "harsh_truths": "Getting in is nearly impossible - only top 50 NEET ranks. MBBS is 5.5 years of intense study. Internship is grueling. Doctor salaries in India are not proportional to the effort."
+    }
+  },
+  {
+    "name": "Maulana Azad Medical College (MAMC)",
+    "location": "New Delhi",
+    "state": "Delhi",
+    "annual_fees": 15000,
+    "courses_offered": ["MBBS", "BDS (Dentistry)"],
+    "streams_accepted": ["PCB", "PCMB"],
+    "exam_cutoffs": {"NEET UG": 200},
+    "official_website": "https://mamc.ac.in",
+    "ranking": 5,
+    "community_insights": {
+      "placements": "Excellent for PG admissions. Strong alumni network.",
+      "hostel_life": "Decent hostel. Located in central Delhi.",
+      "faculty_feedback": "Experienced faculty with strong clinical exposure.",
+      "general_reviews": "One of the best government medical colleges after AIIMS.",
+      "harsh_truths": "Infrastructure is aging. Patient load is very high which can be overwhelming for students."
+    }
+  },
+  {
+    "name": "Symbiosis International University",
+    "location": "Pune",
+    "state": "Maharashtra",
+    "annual_fees": 350000,
+    "courses_offered": ["BBA", "BBA Finance", "BBA Marketing", "BBA HR", "B.Com", "B.Com (Hons)", "Economics (Hons)", "LLB (Law - 5 year integrated)", "BJMC (Journalism & Mass Communication)"],
+    "streams_accepted": ["Commerce", "Arts/Humanities", "PCM", "PCB", "PCMB"],
+    "exam_cutoffs": {"SET (Symbiosis)": 60},
+    "official_website": "https://www.siu.edu.in",
+    "ranking": 3,
+    "community_insights": {
+      "placements": "Good placements for BBA/MBA. Average 5-8 LPA for BBA graduates.",
+      "hostel_life": "Excellent campus life. International exposure. Great fests.",
+      "faculty_feedback": "Good faculty with industry experience.",
+      "general_reviews": "Top private university for commerce and law students.",
+      "harsh_truths": "Very expensive. Fees keep increasing. Not all courses have equal placement support."
+    }
+  },
+  {
+    "name": "National Institute of Technology Trichy (NIT Trichy)",
+    "location": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "annual_fees": 150000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "Electronics & Communication (ECE)", "Mechanical Engineering", "Civil Engineering", "Chemical Engineering", "Electrical Engineering (EE)"],
+    "streams_accepted": ["PCM", "PCMB"],
+    "exam_cutoffs": {"JEE Main": 10000},
+    "official_website": "https://www.nitt.edu",
+    "ranking": 8,
+    "community_insights": {
+      "placements": "Excellent placements. Average 8-12 LPA. Top NITs are comparable to IITs.",
+      "hostel_life": "Great campus life. Beautiful campus near river Cauvery.",
+      "faculty_feedback": "Good faculty. Strong research culture.",
+      "general_reviews": "Best NIT in India. Great value for money compared to private colleges.",
+      "harsh_truths": "Located in a tier-2 city. Tamil Nadu heat can be tough for non-locals. Competition is intense."
+    }
+  },
+  {
+    "name": "Manipal Academy of Higher Education",
+    "location": "Manipal",
+    "state": "Karnataka",
+    "annual_fees": 450000,
+    "courses_offered": ["MBBS", "BDS (Dentistry)", "B.Pharm", "B.Sc Nursing", "Computer Science & Engineering (CSE)", "Electronics & Communication (ECE)", "Mechanical Engineering", "BBA", "B.Com"],
+    "streams_accepted": ["PCM", "PCB", "PCMB", "Commerce"],
+    "exam_cutoffs": {"NEET UG": 50000, "JEE Main": 300000, "MHT-CET (Engineering)": 70.0},
+    "official_website": "https://manipal.edu",
+    "ranking": 15,
+    "community_insights": {
+      "placements": "Good placements across departments. Medical graduates do well in PG exams.",
+      "hostel_life": "Manipal is a student city. Excellent campus life and social scene.",
+      "faculty_feedback": "Good faculty. Strong clinical exposure for medical students.",
+      "general_reviews": "Great all-round university. Good for students who want a complete college experience.",
+      "harsh_truths": "Very expensive, especially for MBBS. Management quota fees can be 50-80 lakhs for MBBS. Cost of living in Manipal is high."
+    }
+  },
+  {
+    "name": "Delhi University - SRCC",
+    "location": "New Delhi",
+    "state": "Delhi",
+    "annual_fees": 25000,
+    "courses_offered": ["B.Com (Hons)", "Economics (Hons)"],
+    "streams_accepted": ["Commerce", "Arts/Humanities", "PCM", "PCB", "PCMB"],
+    "exam_cutoffs": {"CUET": 95},
+    "official_website": "https://srcc.edu",
+    "ranking": 1,
+    "community_insights": {
+      "placements": "Exceptional placements for commerce. Top recruiters: McKinsey, BCG, Deloitte, Big 4.",
+      "hostel_life": "No dedicated hostel. Students find PGs near campus in North Delhi.",
+      "faculty_feedback": "Excellent faculty. Many are renowned economists and CAs.",
+      "general_reviews": "Best commerce college in India. SRCC degree opens doors everywhere.",
+      "harsh_truths": "Cutoffs are insanely high (99%+ in CUET). No hostel facility. North Delhi can be unsafe at night. Extreme pressure to perform."
+    }
+  },
+  {
+    "name": "IIM Indore - IPM Program",
+    "location": "Indore",
+    "state": "Madhya Pradesh",
+    "annual_fees": 400000,
+    "courses_offered": ["BBA", "BBA Finance", "BBA Marketing"],
+    "streams_accepted": ["Commerce", "Arts/Humanities", "PCM", "PCB", "PCMB"],
+    "exam_cutoffs": {"IPMAT (IIM Indore/Rohtak)": 80},
+    "official_website": "https://www.iimidr.ac.in",
+    "ranking": 1,
+    "community_insights": {
+      "placements": "Excellent. IIM brand name helps. Average package 12+ LPA after IPM.",
+      "hostel_life": "World-class IIM campus. Great facilities.",
+      "faculty_feedback": "Top-notch IIM faculty.",
+      "general_reviews": "Best BBA program in India. IIM brand at undergraduate level.",
+      "harsh_truths": "IPMAT is very competitive. 5-year program is long. Fees are high. Not all students get IIM-level packages after IPM."
+    }
+  },
+  {
+    "name": "National Law School of India University (NLSIU)",
+    "location": "Bangalore",
+    "state": "Karnataka",
+    "annual_fees": 250000,
+    "courses_offered": ["LLB (Law - 5 year integrated)"],
+    "streams_accepted": ["Commerce", "Arts/Humanities", "PCM", "PCB", "PCMB"],
+    "exam_cutoffs": {"CLAT": 50},
+    "official_website": "https://nls.ac.in",
+    "ranking": 1,
+    "community_insights": {
+      "placements": "Top law firm placements. Average 10-15 LPA. Many go into judiciary or civil services.",
+      "hostel_life": "Good campus. Bangalore location is a plus.",
+      "faculty_feedback": "Excellent legal faculty. Strong moot court culture.",
+      "general_reviews": "Best law college in India. NLSIU degree is gold standard in legal profession.",
+      "harsh_truths": "CLAT cutoff is extremely high. Law career in India is slow to start. Initial salaries at law firms can be low despite the brand name."
+    }
+  },
+  {
+    "name": "College of Engineering Pune (COEP)",
+    "location": "Pune",
+    "state": "Maharashtra",
+    "annual_fees": 120000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "Electronics & Communication (ECE)", "Mechanical Engineering", "Civil Engineering", "Information Technology (IT)"],
+    "streams_accepted": ["PCM", "PCMB"],
+    "exam_cutoffs": {"MHT-CET (Engineering)": 98.0, "JEE Main": 50000},
+    "official_website": "https://www.coep.org.in",
+    "ranking": 25,
+    "community_insights": {
+      "placements": "Good placements. Average 6-8 LPA. Pune IT industry is a big advantage.",
+      "hostel_life": "Good hostel. Pune is a great city for students.",
+      "faculty_feedback": "Experienced faculty. Good industry connections in Pune.",
+      "general_reviews": "Best government engineering college in Maharashtra after IITs/NITs.",
+      "harsh_truths": "MHT-CET cutoff is very high. Infrastructure is old in some departments."
+    }
+  },
+  {
+    "name": "Amity University Noida",
+    "location": "Noida",
+    "state": "Uttar Pradesh",
+    "annual_fees": 300000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "CSE - AI & ML", "CSE - Data Science", "BBA", "B.Com", "BA (Economics, Psychology, Sociology, Political Science, History, Geography, English)", "BJMC (Journalism & Mass Communication)", "B.Des (Design)", "LLB (Law - 5 year integrated)"],
+    "streams_accepted": ["PCM", "PCB", "PCMB", "Commerce", "Arts/Humanities"],
+    "exam_cutoffs": {"CUET": 60, "JEE Main": 800000},
+    "official_website": "https://www.amity.edu",
+    "ranking": 30,
+    "community_insights": {
+      "placements": "Decent placements for CSE. Other departments are average.",
+      "hostel_life": "Good campus infrastructure. Strict rules in hostel.",
+      "faculty_feedback": "Mixed reviews. Some good professors, many average.",
+      "general_reviews": "Good option for students who want a private university experience near Delhi.",
+      "harsh_truths": "Very expensive for the quality offered. Placement stats are often inflated. Strict discipline policies. Not worth the fees for non-CSE branches."
+    }
+  },
+  {
+    "name": "National Institute of Technology Karnataka (NITK Surathkal)",
+    "location": "Surathkal",
+    "state": "Karnataka",
+    "annual_fees": 160000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "Electronics & Communication (ECE)", "Mechanical Engineering", "Civil Engineering", "Electrical Engineering (EE)", "Chemical Engineering"],
+    "streams_accepted": ["PCM", "PCMB"],
+    "exam_cutoffs": {"JEE Main": 15000},
+    "official_website": "https://www.nitk.ac.in",
+    "ranking": 9,
+    "community_insights": {
+      "placements": "Excellent placements. Average 8-12 LPA. Great industry connections.",
+      "hostel_life": "Beautiful coastal campus. Good hostel facilities.",
+      "faculty_feedback": "Strong faculty with good research output.",
+      "general_reviews": "One of the top NITs. Great campus near the beach.",
+      "harsh_truths": "Remote location. Limited nightlife. Humid coastal climate."
+    }
+  },
+  {
+    "name": "Delhi University - Hindu College",
+    "location": "New Delhi",
+    "state": "Delhi",
+    "annual_fees": 20000,
+    "courses_offered": ["BA (Economics, Psychology, Sociology, Political Science, History, Geography, English)", "B.Com (Hons)", "B.Sc (Physics, Chemistry, Maths)"],
+    "streams_accepted": ["PCM", "PCB", "PCMB", "Commerce", "Arts/Humanities"],
+    "exam_cutoffs": {"CUET": 96},
+    "official_website": "https://hinducollege.ac.in",
+    "ranking": 3,
+    "community_insights": {
+      "placements": "Good placements for commerce and economics. Strong alumni network.",
+      "hostel_life": "Limited hostel seats. Mostly day scholars.",
+      "faculty_feedback": "Excellent faculty, especially in sciences and humanities.",
+      "general_reviews": "Prestigious DU college with rich history and culture.",
+      "harsh_truths": "Cutoffs are very high. Hostel accommodation is extremely limited. Not all courses have good placement support."
+    }
+  },
+  {
+    "name": "PSG College of Technology",
+    "location": "Coimbatore",
+    "state": "Tamil Nadu",
+    "annual_fees": 100000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "Electronics & Communication (ECE)", "Mechanical Engineering", "Electrical Engineering (EE)", "Information Technology (IT)", "Biotechnology Engineering"],
+    "streams_accepted": ["PCM", "PCMB"],
+    "exam_cutoffs": {"TNEA": 5000, "JEE Main": 300000},
+    "official_website": "https://www.psgtech.edu",
+    "ranking": 30,
+    "community_insights": {
+      "placements": "Good placements. Average 5-7 LPA. Strong industry connections in Tamil Nadu.",
+      "hostel_life": "Good campus life. Coimbatore has pleasant weather.",
+      "faculty_feedback": "Experienced faculty with industry background.",
+      "general_reviews": "One of the oldest and best engineering colleges in Tamil Nadu.",
+      "harsh_truths": "Coimbatore is not a metro city. Limited exposure compared to bigger cities. Strict dress code."
+    }
+  },
+  {
+    "name": "Chandigarh University",
+    "location": "Chandigarh",
+    "state": "Chandigarh",
+    "annual_fees": 200000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "CSE - AI & ML", "CSE - Data Science", "Electronics & Communication (ECE)", "Mechanical Engineering", "BBA", "B.Com", "BA (Economics, Psychology, Sociology, Political Science, History, Geography, English)", "LLB (Law - 5 year integrated)", "BJMC (Journalism & Mass Communication)"],
+    "streams_accepted": ["PCM", "PCB", "PCMB", "Commerce", "Arts/Humanities"],
+    "exam_cutoffs": {"CUET": 70, "JEE Main": 600000},
+    "official_website": "https://www.cuchd.in",
+    "ranking": 35,
+    "community_insights": {
+      "placements": "Good placements. Average 4-6 LPA. Many companies visit campus.",
+      "hostel_life": "Modern campus with good infrastructure.",
+      "faculty_feedback": "Industry-oriented teaching approach.",
+      "general_reviews": "Fast-growing private university with good ROI.",
+      "harsh_truths": "Fees are increasing rapidly. Strict attendance rules. Location is outskirts of Chandigarh."
+    }
+  },
+  {
+    "name": "Thapar Institute of Engineering and Technology",
+    "location": "Patiala",
+    "state": "Punjab",
+    "annual_fees": 400000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "Electronics & Communication (ECE)", "Mechanical Engineering", "Electrical Engineering (EE)", "Chemical Engineering", "Biotechnology Engineering"],
+    "streams_accepted": ["PCM", "PCMB"],
+    "exam_cutoffs": {"JEE Main": 100000, "Thapar Entrance Exam": 70.0},
+    "official_website": "https://www.thapar.edu",
+    "ranking": 25,
+    "community_insights": {
+      "placements": "Good placements. Average 6-8 LPA for CSE. Many students go abroad for MS.",
+      "hostel_life": "Good campus. Patiala is a cultural city.",
+      "faculty_feedback": "Qualified faculty with good research output.",
+      "general_reviews": "Good private engineering college in North India.",
+      "harsh_truths": "Expensive fees. Patiala has limited career opportunities. Weather extremes."
+    }
+  },
+  {
+    "name": "Jamia Millia Islamia",
+    "location": "New Delhi",
+    "state": "Delhi",
+    "annual_fees": 15000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "Electrical Engineering (EE)", "Mechanical Engineering", "Civil Engineering", "BBA", "B.Com", "BA (Economics, Psychology, Sociology, Political Science, History, Geography, English)", "BJMC (Journalism & Mass Communication)"],
+    "streams_accepted": ["PCM", "PCB", "PCMB", "Commerce", "Arts/Humanities"],
+    "exam_cutoffs": {"JEE Main": 200000, "CUET": 80},
+    "official_website": "https://www.jmi.ac.in",
+    "ranking": 12,
+    "community_insights": {
+      "placements": "Good placements for CSE. Average 6-8 LPA. Government college with low fees.",
+      "hostel_life": "Good campus life. Delhi location is a big plus.",
+      "faculty_feedback": "Strong faculty across departments.",
+      "general_reviews": "Excellent central university with great value for money.",
+      "harsh_truths": "Competition is high. Limited seats. Campus can get crowded."
+    }
+  },
+  {
+    "name": "Banaras Hindu University (BHU)",
+    "location": "Varanasi",
+    "state": "Uttar Pradesh",
+    "annual_fees": 12000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "Electronics & Communication (ECE)", "Mechanical Engineering", "Civil Engineering", "BBA", "B.Com (Hons)", "BA (Economics, Psychology, Sociology, Political Science, History, Geography, English)", "B.Sc (Physics, Chemistry, Maths)", "LLB (Law - 5 year integrated)"],
+    "streams_accepted": ["PCM", "PCB", "PCMB", "Commerce", "Arts/Humanities"],
+    "exam_cutoffs": {"CUET": 85, "JEE Main": 300000},
+    "official_website": "https://www.bhu.ac.in",
+    "ranking": 10,
+    "community_insights": {
+      "placements": "Decent placements. Average 5-7 LPA. Huge campus with rich history.",
+      "hostel_life": "Massive campus with good hostel facilities. Varanasi is a spiritual city.",
+      "faculty_feedback": "Strong faculty with many PhD holders.",
+      "general_reviews": "One of the oldest and most prestigious universities in India.",
+      "harsh_truths": "Varanasi can be overwhelming. Infrastructure is aging in some departments. Summer heat is extreme."
+    }
+  },
+  {
+    "name": "Christ University",
+    "location": "Bangalore",
+    "state": "Karnataka",
+    "annual_fees": 120000,
+    "courses_offered": ["BBA", "BBA Finance", "BBA Marketing", "B.Com", "B.Com (Hons)", "Economics (Hons)", "BA (Economics, Psychology, Sociology, Political Science, History, Geography, English)", "BJMC (Journalism & Mass Communication)", "Computer Science & Engineering (CSE)", "B.Sc (Physics, Chemistry, Maths)"],
+    "streams_accepted": ["Commerce", "Arts/Humanities", "PCM", "PCB", "PCMB"],
+    "exam_cutoffs": {"CUET": 80},
+    "official_website": "https://christuniversity.in",
+    "ranking": 10,
+    "community_insights": {
+      "placements": "Good placements for management courses. Average 5-8 LPA.",
+      "hostel_life": "Excellent campus in Bangalore. Great student life.",
+      "faculty_feedback": "Good faculty with industry exposure.",
+      "general_reviews": "Top private university in India for commerce and arts.",
+      "harsh_truths": "Strict dress code and discipline rules. Fees have been increasing. Bangalore cost of living is high."
+    }
+  },
+  {
+    "name": "St. Stephen's College, Delhi University",
+    "location": "New Delhi",
+    "state": "Delhi",
+    "annual_fees": 18000,
+    "courses_offered": ["BA (Economics, Psychology, Sociology, Political Science, History, Geography, English)", "B.Com (Hons)", "B.Sc (Physics, Chemistry, Maths)"],
+    "streams_accepted": ["Commerce", "Arts/Humanities", "PCM", "PCB", "PCMB"],
+    "exam_cutoffs": {"CUET": 98},
+    "official_website": "https://www.ststephens.edu",
+    "ranking": 2,
+    "community_insights": {
+      "placements": "Excellent for humanities and commerce. Top companies recruit.",
+      "hostel_life": "Historic hostel with rich culture. Limited seats.",
+      "faculty_feedback": "Brilliant faculty. Many are renowned scholars.",
+      "general_reviews": "Most prestigious college in India for humanities and sciences.",
+      "harsh_truths": "Insanely high cutoffs. Limited hostel. Elitist culture can be intimidating."
+    }
+  },
+  {
+    "name": "IIIT Hyderabad",
+    "location": "Hyderabad",
+    "state": "Telangana",
+    "annual_fees": 400000,
+    "courses_offered": ["Computer Science & Engineering (CSE)", "CSE - AI & ML", "CSE - Data Science", "Electronics & Communication (ECE)", "Information Technology (IT)"],
+    "streams_accepted": ["PCM", "PCMB"],
+    "exam_cutoffs": {"JEE Main": 10000, "JEE Advanced": 5000},
+    "official_website": "https://www.iiit.ac.in",
+    "ranking": 10,
+    "community_insights": {
+      "placements": "Excellent placements. Average 15+ LPA for CSE. Top IT companies visit.",
+      "hostel_life": "Great campus in Hyderabad tech hub. Startup culture.",
+      "faculty_feedback": "Outstanding faculty with strong industry connections.",
+      "general_reviews": "Best IIIT in India. Comparable to IITs for CSE.",
+      "harsh_truths": "Very expensive for a government institute. Focus is heavily on CSE/IT. Intense academic pressure."
+    }
+  },
+  {
+    "name": "Loyola College, Chennai",
+    "location": "Chennai",
+    "state": "Tamil Nadu",
+    "annual_fees": 15000,
+    "courses_offered": ["BBA", "B.Com", "B.Com (Hons)", "Economics (Hons)", "BA (Economics, Psychology, Sociology, Political Science, History, Geography, English)", "B.Sc (Physics, Chemistry, Maths)"],
+    "streams_accepted": ["Commerce", "Arts/Humanities", "PCM", "PCB", "PCMB"],
+    "exam_cutoffs": {"CUET": 90},
+    "official_website": "https://www.loyolacollege.edu",
+    "ranking": 4,
+    "community_insights": {
+      "placements": "Good placements for commerce. Strong alumni network in India and abroad.",
+      "hostel_life": "Historic campus in Chennai. Great student life.",
+      "faculty_feedback": "Excellent faculty. Jesuit education tradition.",
+      "general_reviews": "One of the best colleges in South India for arts and commerce.",
+      "harsh_truths": "Chennai heat and humidity. Strict discipline. Outsiders may face language barrier."
+    }
+  },
+  {
+    "name": "Narsee Monjee College of Commerce and Economics (NMIMS)",
+    "location": "Mumbai",
+    "state": "Maharashtra",
+    "annual_fees": 350000,
+    "courses_offered": ["BBA", "BBA Finance", "BBA Marketing", "B.Com (Hons)", "Economics (Hons)", "BJMC (Journalism & Mass Communication)"],
+    "streams_accepted": ["Commerce", "Arts/Humanities", "PCM", "PCB", "PCMB"],
+    "exam_cutoffs": {"NPAT (NMIMS)": 70.0},
+    "official_website": "https://nmims.edu",
+    "ranking": 8,
+    "community_insights": {
+      "placements": "Good placements. Average 6-8 LPA for BBA. Mumbai location is a plus.",
+      "hostel_life": "Decent hostel. Mumbai is expensive but exciting.",
+      "faculty_feedback": "Industry-experienced faculty.",
+      "general_reviews": "Top private college in Mumbai for commerce and management.",
+      "harsh_truths": "Very expensive. Mumbai cost of living is high. Limited campus space."
+    }
+  }
+]
