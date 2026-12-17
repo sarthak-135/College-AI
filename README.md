@@ -1,126 +1,40 @@
 # College AI
 
-> Smart College Selection Guidance App for Indian Students after 12th Grade
+College AI ranks Indian colleges using a student’s exam results, preferred courses, location and annual budget. A FastAPI backend serves a browser interface and a Flutter client.
 
-## What is College AI?
+## Run locally
 
-College AI is a mobile + web app that helps Indian students find the perfect college based on their:
-- HSC / 12th Grade percentage
-- Stream (PCM, PCB, PCMB, Commerce, Arts)
-- Preferred branches/courses
-- Entrance exam ranks (JEE, NEET, MHT-CET, BITSAT, CLAT, etc.)
-- Preferred locations (all Indian states & UTs)
-- Annual budget
+Use Python 3.11 and an activated virtual environment. Start the API from the repository root so Python can resolve the `backend` package.
 
-It provides a **ranked list of matching colleges** with real community insights including the **harsh truths** about each college.
-
----
-
-## Tech Stack
-
-| Layer | Technology |
-|-------|------------|
-| Mobile App | Flutter (Dart) |
-| Web Frontend | HTML / CSS / JavaScript |
-| Backend API | Python FastAPI |
-| Database | SQLite (dev) / PostgreSQL (prod) |
-| Recommendation | Weighted matching algorithm with caching |
-| Containerization | Docker & Docker Compose |
-
----
-
-## Project Structure
-
-```
-college-ai/
-├── backend/                    # Python FastAPI backend
-│   ├── main.py                 # App entry point with lifespan
-│   ├── config.py               # Configuration
-│   ├── requirements.txt        # Python dependencies
-│   ├── models/                 # Pydantic schemas
-│   ├── routes/                 # API routes (student, college, recommendation, constants)
-│   ├── services/               # Business logic + caching
-│   ├── data/                   # Seed data (JSON) + constants
-│   ├── database/               # SQLAlchemy ORM models + DB setup
-│   └── tests/                  # Pytest tests
-│
-├── frontend/                   # Web frontend
-│   ├── index.html              # Landing page
-│   ├── form.html               # Student profile form
-│   ├── results.html            # College results
-│   ├── css/style.css           # Styles
-│   └── js/                     # JavaScript (fetches data from API)
-│
-├── mobile/                     # Flutter mobile app
-│   ├── lib/
-│   │   ├── main.dart           # App entry point
-│   │   ├── screens/            # UI screens
-│   │   ├── widgets/            # Reusable widgets
-│   │   ├── models/             # Data models
-│   │   ├── services/           # API service + constants service
-│   │   └── utils/              # Fallback constants & colors
-│   └── pubspec.yaml
-│
-├── Dockerfile                  # Backend container
-├── docker-compose.yml           # Dev setup (SQLite)
-├── docker-compose.prod.yml      # Production setup (PostgreSQL)
-├── nginx.conf                   # Nginx config for frontend
-└── .gitlab-ci.yml               # CI/CD pipeline (test, build, docker)
+```sh
+python -m pip install -r backend/requirements.txt
+python -m uvicorn backend.main:app --reload --port 8000
 ```
 
----
+Open the [API explorer](http://localhost:8000/docs). In a second terminal at the repository root, serve the web client.
 
-## Key Improvements
-
-- **Database Integration**: SQLAlchemy ORM with SQLite (dev) / PostgreSQL (prod)
-- **Data Pipeline**: JSON seed data loaded on startup, expandable without code changes
-- **Synced Data**: Constants (streams, branches, exams, states) served from `/constants` API — frontend and mobile fetch dynamically with fallback
-- **Caching**: In-memory recommendation cache (5-min TTL) for repeated queries
-- **26 Colleges**: Expanded from 15 to 26 with diverse coverage
-- **Tests**: Pytest suite for API endpoints, recommendation logic, and data validation
-- **Containerization**: Docker + docker-compose for dev and production
-
----
-
-## Getting Started
-
-### Backend (Local)
-
-```bash
-cd backend
-pip install -r requirements.txt
-uvicorn backend.main:app --reload --port 8000
+```sh
+python -m http.server 8080 --bind 127.0.0.1 --directory frontend
 ```
 
-API docs: `http://localhost:8000/docs`
+Visit [localhost:8080](http://localhost:8080/) and try a sample profile. The browser uses [config.js](frontend/js/config.js) to select the API address.
 
-### Backend (Docker)
+## How results are calculated
 
-```bash
-docker-compose up --build
-```
+The [recommendation route](backend/routes/recommendation.py) checks the cache, tries external college listings and falls back to the local database. Inspect the response’s `source` field to see which path supplied the results. External lookups can take longer than local queries.
 
-### Frontend
+| Factor | Maximum points |
+| --- | ---: |
+| Exam rank or score against cutoff | 30 |
+| Annual fees against budget | 25 |
+| Preferred course | 25 |
+| Location | 20 |
 
-Open `frontend/index.html` in a browser, or serve with:
+The [scoring code](backend/services/recommendation.py) includes a simplified 75% HSC filter for some institutions. Treat scores as a shortlist. Confirm current eligibility, fees and cutoffs with the institution or counselling authority.
 
-```bash
-docker-compose up frontend
-```
+## Data and API
 
-### Flutter App
-
-```bash
-cd mobile
-flutter pub get
-flutter run
-```
-
-> Make sure the backend is running before launching the app.
-
----
-
-## API Endpoints
+On startup, an empty database is populated from [colleges_seed.json](backend/data/colleges_seed.json). Editing the seed file leaves existing rows unchanged. To try a fresh dataset, point `DATABASE_URL` at a new SQLite file before starting the API.
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -132,35 +46,12 @@ flutter run
 | GET | `/colleges/{id}` | Get college details |
 | POST | `/recommend/` | Get ranked recommendations (cached) |
 
----
+## Tests
 
-## Running Tests
+Run `python -m pytest backend/tests -q` from the repository root. The recommendation API test uses a simulated empty web result so it can test the database fallback without waiting for external sites.
 
-```bash
-cd backend
-pip install pytest httpx
-python -m pytest tests/ -v
-```
+## Other ways to run
 
----
-
-## Recommendation Algorithm
-
-| Factor | Weight |
-|--------|--------|
-| Exam rank vs cutoff | 30% |
-| Budget vs fees | 25% |
-| Branch preference match | 25% |
-| Location preference | 20% |
-
-IIT/NIT/IIIT/GFTI require HSC >= 75%.
-
----
-
-## Deployment
-
-For production with PostgreSQL:
-
-```bash
-docker-compose -f docker-compose.prod.yml up --build
-```
+- **Docker** — Run `docker compose up --build` from the root. The local stack uses ports 8000 and 8080. The database lives in a named volume. Back up existing data before switching from an older container.
+- **Flutter** — The [mobile directory](mobile) contains Dart sources and a package manifest. In a Flutter project with the target platform configured, set `kBaseUrl` in [constants.dart](mobile/lib/utils/constants.dart) to an API address reachable from the device. Run `flutter pub get` followed by `flutter run`. On a physical phone, localhost points to the phone.
+- **Deployment** — Review [the production Compose file](docker-compose.prod.yml) and [nginx.conf](nginx.conf) before use. Configure credentials, a compatible database driver and the API proxy for your host.

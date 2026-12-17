@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+*.log
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.local
+*.db
+*.db-*
+.dart_tool/
+.flutter-plugins-dependencies
+mobile/build/

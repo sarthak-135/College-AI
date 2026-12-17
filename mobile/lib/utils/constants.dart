@@ -1,3 +1,5 @@
+import 'package:flutter/material.dart';
+
 class AppColors {
   static const primary = Color(0xFF6C63FF);
   static const secondary = Color(0xFF3ECFCF);
@@ -10,8 +12,6 @@ class AppColors {
   static const warning = Color(0xFFFF9800);
   static const danger = Color(0xFFF44336);
 }
-
-import 'package:flutter/material.dart';
 
 const String kBaseUrl = 'http://localhost:8000';
 

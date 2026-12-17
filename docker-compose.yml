@@ -8,9 +8,9 @@ services:
     ports:
       - "8000:8000"
     environment:
-      - DATABASE_URL=sqlite:///./college_ai.db
+      - DATABASE_URL=sqlite:////data/college_ai.db
     volumes:
-      - backend_data:/app/backend
+      - backend_data:/data
     restart: unless-stopped
 
   frontend:

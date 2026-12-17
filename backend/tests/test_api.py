@@ -31,7 +31,8 @@ class TestAPI:
         for c in data:
             assert c["state"].lower() == "maharashtra"
 
-    def test_recommend_endpoint(self, client):
+    def test_recommend_endpoint(self, client, monkeypatch):
+        monkeypatch.setattr("backend.routes.recommendation.scrape_all_sources", lambda profile: [])
         profile = {
             "hsc_percentage": 90.0,
             "stream": "PCM",
@@ -45,6 +46,7 @@ class TestAPI:
         data = response.json()
         assert "colleges" in data
         assert data["total"] >= 0
+        assert data["source"] == "database"
 
     def test_constants_endpoint(self, client):
         response = client.get("/constants")
